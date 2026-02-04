@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+@import url('https://fonts.cdnfonts.com/css/helvetica-neue-55');
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: 14px; /* Default font size */
+    line-height: 1.8; /* Default line height */
+    color: #262626;
+  }
+
+  body, h1, h2, h3, h4, h5, h6, p, ul, ol, li, figure, figcaption, blockquote, dl, dd {
+    margin: 0;
+    padding: 0;
+  }
+  
+
+  h1{
+    font-size: 50px;
+    font-family: 'Helvetica Neue', sans-serif;
+  }
+
+  section,
+  footer{
+    padding: 60px 0px;
+  }
+
+  .OurNavbar {
+    background-color: #5b439c !important;
+    position: fixed;
+    width: 100%;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    z-index: 999;
+}
+
+  .OurNavbar .nav-link{
+    color: #ffffff !important;
+    padding: 5px 20px !important;
+  }
+
+.OurNavbar .navbar-brand{
+    font-size: 24px;
+    font-family: 'Helvetica Neue', sans-serif;
+    font-weight: 500;
+    color: #ffffff;
+    letter-spacing: 0.9px;
+}
+
+.OurNavbar .navbar-brand:hover{
+    color: #ffffff;
+}
+
+.OurNavbar .loginbtn{
+    background-color: #1da7ff;
+    border-radius: 20px;
+    width: 80px;
+    text-align: center;
+    border: 2px solid #1da7ff;
+}
+
+.OurNavbar .loginbtn:hover{
+  background-color: transparent;
+  border: 2px solid #1da7ff;
+}
+
+.MainSection{
+    height: 100vh;
+    background-image: url(../Imgaes/Banner.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.MainSection h1{
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.MainSection p{
+    text-align: center;
+    color: #ffffff;
+    width: 85%;
+    margin: auto;
+    line-height: 30px;
+    letter-spacing: 0.7px;
+}
+
+.TopHeading h2{
+  font-size: 32px;
+  font-family: 'Helvetica Neue', sans-serif;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.TopHeading h2:after{
+  border-top: 5px solid #5a4496;
+  content: "";
+  margin: 0 auto;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 70px;
+  z-index: -1;
+}
+
+.OurService{
+  text-align: center;
+}
+
+.OurService .Card{
+  text-align: center;
+  margin-top: 25%;
+  margin-bottom: 25%;
+}
+
+.OurService .Card img{
+  width: 70px;
+  height: 70px;
+}
+
+.OurService .Card h4{
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  padding-top: 20px;
+  letter-spacing: 0.5px;
+}
+
+.OurService .LearnBtn{
+  color: #1da7ff;
+  background: transparent;
+  border: 2px solid #1da7ff;
+  width: 150px;
+  padding: 10px;
+  margin: auto;
+  border-radius: 25px;
+}
+
+.OurService .LearnBtn:hover{
+  background: #1da7ff;
+  color: #fff;
+  transition: 0.8s;
+}
+
+.Bluebg{
+  background-color: #5b439c;
+}
+
+.CountSection .Card{
+  text-align: center;
+  margin: auto;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.CountSection .Card::after{
+  border-bottom: 4px solid #1da7ff;
+  content: "";
+  margin: 0 auto;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 70px;
+  z-index: 999;
+}
+
+.CountSection .Card h1{
+  color: #fff;
+  opacity: 0.5;
+  font-weight: 600;
+}
+
+.CountSection .Card p{
+  color: #fff;
+  letter-spacing: 0.5px;
+}
+
+.aboutus .Details h1{
+  font-size: 32px;
+  font-family: 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  position: relative;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.aboutus .Details h1:after{
+  border-top: 5px solid #5a4496;
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 70px;
+  z-index: -1;
+}
+
+.ClientSection .card{
+  padding: 15px;
+  margin-top: 25px;
+}
+
+.ClientSection .card img{
+  width: 85px;
+}
+
+.ClientSection .card .d-flex{
+  gap: 15px;
+}
+
+.ClientSection .InnerDetail h2{
+  font-family: 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.ClientSection .InnerDetail h5{
+  font-family: 'Helvetica Neue', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.ClientSection .card p{
+  margin-top: 15px;
+}
+
+footer{
+  background-color: #28272f;
+}
+
+footer .TopHeading{
+  border-bottom: 1px solid #76757e;
+  padding-bottom: 15px;
+}
+
+footer .d-flex{
+  align-items: center;
+  gap: 15px;
+  margin-top: 15%;
+}
+
+footer .d-flex img{
+  width: 50px;
+}
+
+footer .InnerDetail h2{
+font-size: 16px;
+color: #fff;
+}
+
+footer .InnerDetail p{
+  color: #fff;
+  opacity: 0.6;
+}
+
+.Copyright{
+  text-align: center;
+  padding: 15px;
+  background-color: #1c1b24;
+  color: #fff;
+}
+
+.Copyright span{
+  color: #1da7ff;
+  letter-spacing: 0.5px;
+  font-weight: 500;
+}
